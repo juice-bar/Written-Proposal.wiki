@@ -1,1 +1,1 @@
-Welcome to the Written-Proposal wiki!
+[Written Proposal](https://github.com/juice-bar/Written-Proposal/wiki/Written-Proposal)
